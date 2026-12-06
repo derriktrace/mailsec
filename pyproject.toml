@@ -15,7 +15,7 @@ dependencies = [
   "psycopg[c]>=3.2,<4", "httpx>=0.28,<1", "pydantic>=2.10,<3",
   "python-multipart>=0.0.20,<1", "python-dotenv>=1.0,<2", "PyYAML>=6,<7",
   "tldextract>=5.1,<6", "google-auth[requests]>=2.38,<3",
-  "cryptography>=46,<51", "google-auth-oauthlib>=1.2,<2",
+  "cryptography>=46,<52", "google-auth-oauthlib>=1.2,<2",
 ]
 
 [project.optional-dependencies]
